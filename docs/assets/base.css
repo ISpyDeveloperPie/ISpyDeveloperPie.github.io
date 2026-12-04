@@ -438,7 +438,7 @@ html { --wf-designer--textColorLight: #ebebeb; --wf-designer--textColor: #d9d9d9
   .kit-scrollbar.with-track { scrollbar-color: var(--wf-designer--scrollbarThumbColor) var(--wf-designer--scrollbarTrackColor); }
 }
 .wf-editing-text { outline: rgb(36, 150, 255) solid 1px; outline-offset: 6px; box-shadow: rgba(36, 150, 255, 0.25) 0px 0px 12px 5px; position: relative; z-index: 2; user-select: text; }
-html { overflow: hidden; }
+
 html.site-scrollbar { scrollbar-width: none; }
 html.site-scrollbar::-webkit-scrollbar { display: none; overflow: auto scroll; }
 html.wf-drag-mode * { cursor: grabbing !important; }
